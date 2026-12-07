@@ -11,7 +11,7 @@ dist/
 build/
 .pytest_cache/
 .ruff_cache/
-
+ 
 # Datos locales (documentos fuente y respuestas del Google Forms no van al repo).
 # Se usa data/* y no data/ porque git no permite re-incluir un archivo cuyo
 # directorio padre está excluido: con data/ el .gitkeep nunca se versionaría.
@@ -28,6 +28,7 @@ src/studify/public/audio/*.wav
 # cada instalación. Las de Piper salen de sharvard, que parte de una voz con
 # datos solo para investigación (AVANCE.md §5.38): no se publican en el repo.
 src/studify/public/muestras_voz/*
+docs/
 !src/studify/public/muestras_voz/.gitkeep
 *.pdf
 *.pptx
